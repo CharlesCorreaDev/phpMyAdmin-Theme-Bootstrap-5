@@ -1,0 +1,1 @@
+# phpMyAdmin-Theme-Bootstrap-5
